@@ -1,9 +1,16 @@
+local set = vim.opt
+
 -- Numbers
-vim.opt.number = true
-vim.opt.relativenumber = true
+set.number = true
+set.relativenumber = true
 
 -- Tab behaviour
-vim.opt.tabstop = 2
-vim.opt.shiftwidth = 2
-vim.opt.expandtab = true
-vim.opt.autoindent = true
+set.tabstop = 2
+set.shiftwidth = 2
+set.expandtab = true
+set.autoindent = true
+
+-- Appearance
+set.cursorline = true
+set.termguicolors = true
+set.scrolloff = 8
